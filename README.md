@@ -1,0 +1,2 @@
+# shoperAI
+shopping agent
